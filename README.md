@@ -1,1 +1,1 @@
-<p align="center"><img src="./assets/cabinet.png" width="100%" alt="PLAI — empty wooden and steel display cabinet"></p>
+<p align="center"><img src="./assets/plai-rack.png" width="100%" alt="PLAI — empty display rack with six project holders"></p>
